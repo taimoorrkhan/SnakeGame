@@ -1,0 +1,5 @@
+We have to Calculate the Snake movement for every frame and and also for upcoming frames based on the user input. We also have to check for collisions with walls and self.
+
+we will have an array to keep and track of the snake object  and for objects we will have every object with x and y coordinates.
+
+if snake consume food we will add one more object to the snake array at the end.
